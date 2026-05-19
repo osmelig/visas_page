@@ -1,0 +1,238 @@
+/* ============================================================
+   VisaWorld Cuba – style.css
+   Paleta: Champán / Dorado / Azul marino profundo / Blanco marfil
+   ============================================================ */
+
+/* ---- Variables ---- */
+:root {
+  --navy:     #0a1628;
+  --navy2:    #0f2040;
+  --gold:     #c9973a;
+  --gold2:    #e8b850;
+  --cream:    #f8f4ed;
+  --white:    #ffffff;
+  --text:     #1a1a2e;
+  --text-m:   #4a4a6a;
+  --text-l:   #8888aa;
+  --accent:   #1a4b8c;
+  --whatsapp: #25D366;
+  --radius:   14px;
+  --shadow:   0 8px 40px rgba(10,22,40,.12);
+  --shadow-hover: 0 18px 60px rgba(10,22,40,.22);
+  --transition: .35s cubic-bezier(.4,0,.2,1);
+}
+
+/* ---- Reset ---- */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Jost',sans-serif;background:var(--cream);color:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+button{border:none;cursor:pointer;font-family:inherit}
+
+/* ---- Navbar ---- */
+.navbar{
+  position:fixed;top:0;left:0;width:100%;z-index:100;
+  padding:1rem 0;transition:background var(--transition),box-shadow var(--transition);
+}
+.navbar.scrolled{
+  background:rgba(10,22,40,.95);
+  backdrop-filter:blur(14px);
+  box-shadow:0 2px 30px rgba(0,0,0,.25);
+}
+.nav-inner{
+  max-width:1200px;margin:0 auto;padding:0 2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{display:flex;align-items:center;gap:.5rem}
+.logo-icon{color:var(--gold);font-size:1.3rem}
+.logo-text{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--white);letter-spacing:.02em}
+.logo-text span{color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:2rem}
+.nav-links a{color:rgba(255,255,255,.8);font-size:.88rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;transition:color var(--transition)}
+.nav-links a:hover, .nav-links a.active{color:var(--gold)}
+.nav-cta{
+  background:var(--gold);color:var(--navy)!important;
+  padding:.45rem 1.2rem;border-radius:50px;
+  font-weight:600!important;transition:background var(--transition),transform var(--transition)!important;
+}
+.nav-cta:hover{background:var(--gold2)!important;transform:translateY(-2px)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;padding:.3rem}
+.hamburger span{display:block;width:24px;height:2px;background:var(--white);border-radius:2px;transition:var(--transition)}
+
+/* ---- Hero ---- */
+.hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;
+  background:var(--navy);overflow:hidden;
+}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.35}
+.orb1{width:600px;height:600px;background:radial-gradient(circle,#1a4b8c,transparent);top:-100px;left:-150px}
+.orb2{width:500px;height:500px;background:radial-gradient(circle,#c9973a55,transparent);bottom:-50px;right:-100px}
+.orb3{width:300px;height:300px;background:radial-gradient(circle,#1a4b8c66,transparent);top:40%;left:60%}
+.grain{
+  position:absolute;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  opacity:.4;pointer-events:none;
+}
+.hero-content{position:relative;z-index:1;text-align:center;padding:2rem;max-width:800px;color:var(--white)}
+.hero-eyebrow{color:var(--gold);text-transform:uppercase;font-size:0.9rem;letter-spacing:0.1em;margin-bottom:1rem;font-weight:600}
+.hero-title{font-family:'Cormorant Garamond',serif;font-size:4.5rem;line-height:1.1;font-weight:400;margin-bottom:1.5rem}
+.hero-title em{font-style:italic;font-weight:600;color:var(--gold)}
+.hero-sub{font-size:1.15rem;color:rgba(255,255,255,0.8);margin-bottom:2.5rem;font-weight:300}
+.hero-actions{display:flex;justify-content:center;gap:1.5rem;align-items:center}
+.btn-primary{background:var(--gold);color:var(--navy);padding:0.8rem 2rem;border-radius:50px;font-weight:600;transition:var(--transition)}
+.btn-primary:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,0.3);color:var(--white);padding:0.8rem 2rem;border-radius:50px;font-weight:500;transition:var(--transition);display:inline-flex;align-items:center;gap:0.5rem}
+.btn-ghost:hover{background:rgba(255,255,255,0.08);border-color:var(--white)}
+.hero-stats{display:flex;justify-content:center;align-items:center;gap:2rem;margin-top:4rem}
+.stat{display:flex;flex-direction:column;align-items:center}
+.stat-num{font-size:2.5rem;font-weight:600;color:var(--gold);font-family:'Cormorant Garamond',serif}
+.stat-label{font-size:0.85rem;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:0.05em}
+.stat-div{width:1px;height:40px;background:rgba(255,255,255,0.15)}
+
+/* ---- Secciones Basicas ---- */
+.section{padding:5rem 2rem;max-width:1200px;margin:0 auto}
+.section-dark{background:var(--navy2);color:var(--white);border-radius:var(--radius);margin-top:2rem;margin-bottom:2rem;max-width:1160px}
+.section-header{text-align:center;margin-bottom:3.5rem}
+.section-eyebrow{color:var(--gold);text-transform:uppercase;font-size:0.85rem;letter-spacing:0.08em;font-weight:600;margin-bottom:0.5rem}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:600}
+.section-sub{color:var(--text-m);max-width:600px;margin:0 auto;font-size:1.05rem;font-weight:300}
+.section-dark .section-sub{color:rgba(255,255,255,0.7)}
+
+/* ---- Tarjetas (Grids) ---- */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));gap:2rem}
+.card{background:var(--white);border-radius:var(--radius);padding:2rem;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow);position:relative;transition:transform 0.4s cubic-bezier(.4,0,.2,1), box-shadow 0.4s;border:1px solid rgba(10,22,40,0.03)}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover)}
+.card-flag{font-size:2.5rem;margin-bottom:1rem}
+.card-country{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;margin-bottom:0.25rem}
+.card-type{color:var(--gold);font-weight:500;font-size:0.9rem;text-transform:uppercase;letter-spacing:0.03em;margin-bottom:1.5rem}
+.card-details{margin-bottom:2rem}
+.card-details li{display:flex;align-items:center;gap:0.75rem;color:var(--text-m);font-size:0.95rem;margin-bottom:0.6rem}
+.card-details li i{color:var(--gold);font-size:1rem;width:18px}
+.card-footer{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:1.5rem;border-top:1px solid rgba(10,22,40,0.06)}
+.card-price{font-size:1.8rem;font-weight:600;font-family:'Cormorant Garamond',serif}
+.card-price sup{font-size:0.9rem;font-weight:500;margin-left:2px}
+.btn-card{background:var(--navy);color:var(--white);padding:0.6rem 1.2rem;border-radius:50px;font-weight:500;font-size:0.9rem;display:inline-flex;align-items:center;gap:0.5rem;transition:var(--transition)}
+.btn-card:hover{background:var(--gold);color:var(--navy)}
+
+/* ---- Variaciones Premium/Dark ---- */
+.card-featured{border:2px solid var(--gold)}
+.card-badge{position:absolute;top:1rem;right:1rem;background:var(--gold);color:var(--navy);padding:0.25rem 0.75rem;border-radius:50px;font-size:0.75rem;font-weight:600;text-transform:uppercase}
+.card-dark{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);color:var(--white)}
+.card-dark .card-details li{color:rgba(255,255,255,0.7)}
+.card-dark .card-footer{border-top-color:rgba(255,255,255,0.1)}
+.btn-card-dark{background:var(--gold);color:var(--navy)}
+.btn-card-dark:hover{background:var(--white);color:var(--navy)}
+.card-featured-dark{border:1px solid var(--gold)}
+
+/* ---- Vuelos ---- */
+.flight-featured{background:var(--white);border-radius:var(--radius);padding:2.5rem;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:space-between;gap:2rem;margin-bottom:4rem}
+.flight-featured-info{display:flex;align-items:center;gap:1.5rem}
+.flight-flag{font-size:3.5rem}
+.flight-featured-info h3{font-family:'Cormorant Garamond',serif;font-size:2rem;margin-bottom:0.25rem}
+.discount-badge{color:#d93838;font-weight:500;font-size:0.9rem;margin-top:0.5rem}
+.flight-featured-price{border-left:1px solid rgba(10,22,40,0.1);padding-left:2.5rem;display:flex;flex-direction:column;gap:1rem;align-items:center}
+.sub-section-title{font-family:'Cormorant Garamond',serif;font-size:2rem;margin-bottom:1.5rem;text-align:center}
+
+/* ---- Destinos Grid Dinamico ---- */
+.destinations-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:1.2rem}
+.dest-card{background:var(--white);border-radius:var(--radius);padding:1.5rem;text-align:center;box-shadow:var(--shadow);border:1px solid rgba(10,22,40,0.02)}
+.dest-flag{font-size:2rem;margin-bottom:0.5rem}
+.dest-name{font-weight:600;font-size:1.1rem;margin-bottom:1rem}
+.dest-btn{background:transparent;border:1px solid rgba(10,22,40,0.1);color:var(--text-m);padding:0.45rem 1rem;border-radius:50px;font-size:0.85rem;font-weight:500;transition:var(--transition);display:inline-flex;align-items:center;gap:0.4rem}
+.dest-btn:hover{background:var(--whatsapp);color:var(--white);border-color:var(--whatsapp)}
+
+/* ---- Nosotros & Contacto ---- */
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:center}
+.about-text p{margin-bottom:1.5rem;color:var(--text-m);font-size:1.05rem}
+.about-contact{display:flex;flex-direction:column;gap:0.8rem;margin-top:2rem}
+.about-link{display:flex;align-items:center;gap:0.5rem;color:var(--accent);font-weight:500}
+.about-link i{color:var(--gold)}
+.about-features{display:flex;flex-direction:column;gap:1.5rem}
+.feature{display:flex;gap:1rem}
+.feature-icon{background:rgba(201,151,58,0.1);color:var(--gold);width:45px;height:45px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.feature h4{font-family:'Cormorant Garamond',serif;font-size:1.35rem;margin-bottom:0.2rem}
+.feature p{color:var(--text-m);font-size:0.9rem}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:2rem}
+.contact-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);padding:2.5rem 2rem;border-radius:var(--radius);text-align:center;transition:var(--transition);display:block}
+.contact-card:hover{background:rgba(255,255,255,0.06);transform:translateY(-4px)}
+.contact-icon{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-size:1.3rem;margin:0 auto 1.5rem auto}
+.contact-card h4{font-family:'Cormorant Garamond',serif;font-size:1.5rem;margin-bottom:0.25rem}
+.contact-card p{font-weight:600;font-size:1.1rem;margin-bottom:0.2rem;color:var(--gold)}
+.contact-card span{font-size:0.85rem;color:rgba(255,255,255,0.5)}
+
+/* ---- Footer ---- */
+.footer{background:var(--navy);color:rgba(255,255,255,0.6);padding:3rem 2rem;margin-top:4rem;border-top:1px solid rgba(255,255,255,0.05)}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.footer-copy{font-size:0.85rem}
+.footer-links{display:flex;gap:1.5rem;font-size:1.2rem}
+.footer-links a:hover{color:var(--gold)}
+
+/* ============================================================
+   SECCIÓN ADAPTATIVA EXCLUSIVA PARA MÓVILES (MEDIA QUERIES)
+   ============================================================ */
+@media (max-width: 768px) {
+  html { font-size: 15px; }
+  .section { padding: 3.5rem 1.2rem; }
+  .section-title { font-size: 2.3rem !important; }
+
+  /* Navbar Hamburguesa Adaptado */
+  .hamburger {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    z-index: 110;
+  }
+  .nav-links {
+    position: fixed; top: 0; right: -100%;
+    width: 75%; height: 100vh;
+    background: rgba(10, 22, 40, 0.98);
+    backdrop-filter: blur(15px);
+    flex-direction: column; justify-content: center;
+    gap: 2rem; padding: 2rem;
+    transition: right 0.4s cubic-bezier(.4, 0, .2, 1);
+    box-shadow: -5px 0 30px rgba(0,0,0,0.4);
+    z-index: 100;
+  }
+  /* Sincronizado nativamente con .open de tu script */
+  .nav-links.open { right: 0; }
+  .nav-cta { width: 100%; text-align: center; }
+
+  /* Portada (Hero) Móvil */
+  .hero { min-height: auto; padding: 8rem 1.2rem 4rem 1.2rem; }
+  .hero-title { font-size: 2.8rem !important; line-height: 1.15; }
+  .hero-actions { flex-direction: column; width: 100%; gap: 1rem; }
+  .hero-actions a { width: 100%; justify-content: center; display: inline-flex; }
+  .hero-stats { flex-direction: column; gap: 1.2rem; margin-top: 2.5rem; }
+  .stat-div { width: 40px; height: 1px; background: rgba(255,255,255,0.15); margin: 0 auto; }
+
+  /* Reorganización de columnas a filas verticales */
+  .cards-grid, .about-grid, .contact-grid { grid-template-columns: 1fr !important; gap: 1.5rem; }
+  .card, .contact-card { margin: 0 auto; width: 100%; max-width: 380px; }
+
+  /* Grid de otros vuelos generados por JS */
+  #destGrid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+
+  /* Fila de Guyana destacada */
+  .flight-featured { flex-direction: column; text-align: center; padding: 1.5rem; gap: 1.5rem; }
+  .flight-featured-info { flex-direction: column; gap: 1rem; }
+  .flight-featured-price { width: 100%; border-left: none !important; border-top: 1px solid rgba(10,22,40,0.1); padding: 1.5rem 0 0 0 !important; }
+
+  /* Textos informativos de Nosotros */
+  .about-contact { align-items: center; text-align: center; }
+  .footer-inner { flex-direction: column; text-align: center; gap: 1.5rem; }
+}
+
+/* ---- Estilos Requeridos para las Animaciones de Aparición (Scroll Reveal) ---- */
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.6s cubic-bezier(.4,0,.2,1), transform 0.6s cubic-bezier(.4,0,.2,1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

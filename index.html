@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VisaWorld Cuba – Tu Puerta al Mundo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+ 
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">VisaWorld <span>Cuba</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#visados">Visados</a></li>
+        <li><a href="#vuelos">Vuelos</a></li>
+        <li><a href="#paquetes">Paquetes</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto" class="nav-cta">Contactar</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+ 
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grain"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Más de 100 trámites exitosos</p>
+      <h1 class="hero-title">Tu Pasaporte<br/><em>al Mundo</em></h1>
+      <p class="hero-sub">Gestionamos visados, vuelos y paquetes completos desde Cuba con garantía de éxito y asesoría personalizada.</p>
+      <div class="hero-actions">
+        <a href="#visados" class="btn-primary">Ver Visados</a>
+        <a href="https://chat.whatsapp.com/BSVwWWh36iy5NWn88Jydbh" target="_blank" class="btn-ghost">
+          <i class="fab fa-whatsapp"></i> Grupo WhatsApp
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">100+</span><span class="stat-label">Visas Gestionadas</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Destinos</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Garantizado</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span></span>
+    </div>
+  </section>
+ 
+  <!-- VISADOS SOLO TRÁMITE -->
+  <section class="section" id="visados">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Trámite oficial</p>
+        <h2 class="section-title">Visados</h2>
+        <p class="section-sub">Gestión completa de tu visado con asesoría experta. Solo el trámite, sin boleto incluido.</p>
+      </div>
+      <div class="cards-grid" id="visadosGrid">
+ 
+        <!-- Venezuela -->
+        <article class="card" data-visa="Venezuela" data-tipo="Visado de turismo" data-precio="550 USD">
+          <div class="card-flag">🇻🇪</div>
+          <div class="card-body">
+            <h3 class="card-country">Venezuela</h3>
+            <p class="card-type">Visado de turismo</p>
+            <ul class="card-details">
+              <li><i class="fas fa-clock"></i> Trámite rápido</li>
+              <li><i class="fas fa-shield-halved"></i> Asesoría incluida</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">550 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('Venezuela','Visado de turismo','550 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- Ecuador -->
+        <article class="card" data-visa="Ecuador" data-tipo="Visado de turismo" data-precio="1.600 USD">
+          <div class="card-flag">🇪🇨</div>
+          <div class="card-body">
+            <h3 class="card-country">Ecuador</h3>
+            <p class="card-type">Visado de turismo</p>
+            <ul class="card-details">
+              <li><i class="fas fa-clock"></i> Proceso 25 días</li>
+              <li><i class="fas fa-shield-halved"></i> Asesoría incluida</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">1.600 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('Ecuador','Visado de turismo','1.600 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- Brasil -->
+        <article class="card" data-visa="Brasil" data-tipo="Visado de turismo (6 meses, múltiple)" data-precio="1.800 USD">
+          <div class="card-flag">🇧🇷</div>
+          <div class="card-body">
+            <h3 class="card-country">Brasil</h3>
+            <p class="card-type">Visado de turismo · 6 meses · múltiple</p>
+            <ul class="card-details">
+              <li><i class="fas fa-clock"></i> 45 días hábiles</li>
+              <li><i class="fas fa-infinity"></i> Entradas múltiples</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">1.800 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('Brasil','Visado de turismo 6 meses múltiple','1.800 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- Uruguay -->
+        <article class="card" data-visa="Uruguay" data-tipo="Visado de turismo" data-precio="2.800 USD">
+          <div class="card-flag">🇺🇾</div>
+          <div class="card-body">
+            <h3 class="card-country">Uruguay</h3>
+            <p class="card-type">Visado de turismo</p>
+            <ul class="card-details">
+              <li><i class="fas fa-clock"></i> 45 días hábiles</li>
+              <li><i class="fas fa-shield-halved"></i> Asesoría incluida</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">2.800 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('Uruguay','Visado de turismo','2.800 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- República Dominicana -->
+        <article class="card" data-visa="República Dominicana" data-tipo="Visado de turismo" data-precio="1.550 USD">
+          <div class="card-flag">🇩🇴</div>
+          <div class="card-body">
+            <h3 class="card-country">Rep. Dominicana</h3>
+            <p class="card-type">Visado de turismo</p>
+            <ul class="card-details">
+              <li><i class="fas fa-calendar"></i> Vigencia 60 días</li>
+              <li><i class="fas fa-clock"></i> 30 días hábiles</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">1.550 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('República Dominicana','Visado de turismo 60 días','1.550 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- Canadá -->
+        <article class="card card-featured" data-visa="Canadá" data-tipo="Visado de turismo" data-precio="5.600 USD">
+          <div class="card-badge">Premium</div>
+          <div class="card-flag">🇨🇦</div>
+          <div class="card-body">
+            <h3 class="card-country">Canadá</h3>
+            <p class="card-type">Visado de turismo</p>
+            <ul class="card-details">
+              <li><i class="fas fa-infinity"></i> Entradas múltiples</li>
+              <li><i class="fas fa-clock"></i> Trámite 3 meses</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">5.600 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('Canadá','Visado de turismo entradas múltiples','5.600 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- Perú -->
+        <article class="card" data-visa="Perú" data-tipo="Visado de turismo 3 meses" data-precio="3.000 USD">
+          <div class="card-flag">🇵🇪</div>
+          <div class="card-body">
+            <h3 class="card-country">Perú</h3>
+            <p class="card-type">Visado de turismo · 3 meses</p>
+            <ul class="card-details">
+              <li><i class="fas fa-shield-halved"></i> Asesoría incluida</li>
+              <li><i class="fas fa-file-alt"></i> Expediente completo</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">3.000 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('Perú','Visado de turismo 3 meses','3.000 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- Panamá opción 1 -->
+        <article class="card" data-visa="Panamá Opción 1" data-tipo="Visado por un año" data-precio="500 USD">
+          <div class="card-flag">🇵🇦</div>
+          <div class="card-body">
+            <h3 class="card-country">Panamá <span class="tag">Opción 1</span></h3>
+            <p class="card-type">Visado por un año</p>
+            <ul class="card-details">
+              <li><i class="fas fa-redo"></i> Reintento sin costo si no es aprobado</li>
+              <li><i class="fas fa-shield-halved"></i> Asesoría incluida</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">500 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('Panamá (Opción 1)','Visado por un año con reintento gratuito','500 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- Panamá Paquete Básico -->
+        <article class="card card-featured" data-visa="Panamá Paquete Básico" data-tipo="Visado + Boleto ida y vuelta" data-precio="3.000 USD">
+          <div class="card-badge">Garantizado</div>
+          <div class="card-flag">🇵🇦</div>
+          <div class="card-body">
+            <h3 class="card-country">Panamá <span class="tag">Paquete Básico</span></h3>
+            <p class="card-type">Visado + boleto ida y vuelta</p>
+            <ul class="card-details">
+              <li><i class="fas fa-check-circle"></i> Garantizado 100%</li>
+              <li><i class="fas fa-shield-halved"></i> Asesoría completa</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">3.000 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('Panamá (Paquete Básico)','Visado + boleto ida y vuelta garantizado 100%','3.000 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- México 10 años -->
+        <article class="card card-featured" data-visa="México" data-tipo="Visado de turismo 10 años" data-precio="7.000 USD">
+          <div class="card-badge">10 Años</div>
+          <div class="card-flag">🇲🇽</div>
+          <div class="card-body">
+            <h3 class="card-country">México</h3>
+            <p class="card-type">Visado de turismo · 10 años · múltiple</p>
+            <ul class="card-details">
+              <li><i class="fas fa-infinity"></i> Entradas múltiples</li>
+              <li><i class="fas fa-file-alt"></i> Expediente + asesoría</li>
+              <li><i class="fas fa-money-bill-wave"></i> Pago en 3 cuotas</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">7.000 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('México','Visado de turismo 10 años entradas múltiples (pago en 3 cuotas)','7.000 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+
+        <!-- México 6 meses -->
+        <article class="card card-featured" data-visa="México" data-tipo="Visado de turismo 6 meses" data-precio="6.000 USD">
+          <div class="card-badge">6 meses</div>
+          <div class="card-flag">🇲🇽</div>
+          <div class="card-body">
+            <h3 class="card-country">México</h3>
+            <p class="card-type">Visado de turismo · 6 meses · múltiple</p>
+            <ul class="card-details">
+              <li><i class="fas fa-infinity"></i> Entradas múltiples</li>
+              <li><i class="fas fa-file-alt"></i> Expediente + asesoría</li>
+              <li><i class="fas fa-money-bill-wave"></i> Pago en 3 cuotas</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">6.000 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('México','Visado de turismo 6 meses entradas múltiples (pago en 3 cuotas)','6.000 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+
+        <!-- Schengen -->
+        <article class="card card-featured" data-visa="Schengen" data-tipo="Visado de turismo" data-precio="7.800 USD">
+          <div class="card-badge">Premium</div>
+          <div class="card-flag">Sch</div>
+          <div class="card-body">
+            <h3 class="card-country">Europa</h3>
+            <p class="card-type">Visado de turismo</p>
+            <ul class="card-details">
+              <li><i class="fas fa-infinity"></i> Entradas múltiples</li>
+              <li><i class="fas fa-clock"></i> Trámite 3 meses</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">7.800 <sup>USD</sup></span>
+            <button class="btn-card" onclick="openWhatsApp('Schengen','Visado de turismo entradas múltiples','7.800 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- PAQUETES VISADO + PASAJE -->
+  <section class="section section-dark" id="paquetes">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Todo incluido</p>
+        <h2 class="section-title">Visado + Pasaje</h2>
+        <p class="section-sub">Paquetes completos: visado, vuelo y todo lo que necesitas en un solo precio.</p>
+      </div>
+      <div class="cards-grid">
+ 
+        <!-- Brasil paquete -->
+        <article class="card card-dark">
+          <div class="card-flag">🇧🇷</div>
+          <div class="card-body">
+            <h3 class="card-country">Brasil</h3>
+            <p class="card-type">Visado + Pasaje</p>
+            <ul class="card-details">
+              <li><i class="fas fa-plane"></i> Vuelo incluido</li>
+              <li><i class="fas fa-clock"></i> 45 días hábiles</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">2.650 <sup>USD</sup></span>
+            <button class="btn-card btn-card-dark" onclick="openWhatsApp('Brasil','Paquete Visado + Pasaje todo incluido','2.650 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- Rep. Dominicana paquete -->
+        <article class="card card-dark">
+          <div class="card-flag">🇩🇴</div>
+          <div class="card-body">
+            <h3 class="card-country">Rep. Dominicana</h3>
+            <p class="card-type">Paquete completo</p>
+            <ul class="card-details">
+              <li><i class="fas fa-plane"></i> Boleto ida y vuelta</li>
+              <li><i class="fas fa-calendar-check"></i> Cita consular</li>
+              <li><i class="fas fa-envelope"></i> Carta de invitación</li>
+              <li><i class="fas fa-check-circle"></i> Visa aprobada</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">2.350 <sup>USD</sup></span>
+            <button class="btn-card btn-card-dark" onclick="openWhatsApp('República Dominicana','Paquete completo: visado + pasaje','2.350 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <!-- Panamá paquete completo -->
+        <article class="card card-dark card-featured-dark">
+          <div class="card-badge">Residencia</div>
+          <div class="card-flag">🇵🇦</div>
+          <div class="card-body">
+            <h3 class="card-country">Panamá <span class="tag">Paquete Completo</span></h3>
+            <p class="card-type">Visado + Vuelo + Residencia Legal</p>
+            <ul class="card-details">
+              <li><i class="fas fa-plane"></i> Vuelo ida y regreso</li>
+              <li><i class="fas fa-home"></i> Residencia legal en Panamá</li>
+              <li><i class="fas fa-check-circle"></i> Garantizado 100%</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">5.000 <sup>USD</sup></span>
+            <button class="btn-card btn-card-dark" onclick="openWhatsApp('Panamá (Paquete Completo)','Visado + Vuelo + Residencia Legal garantizado 100%','5.000 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- VUELOS -->
+  <section class="section" id="vuelos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Solo pasajes</p>
+        <h2 class="section-title">Vuelos</h2>
+        <p class="section-sub">Reserva tu pasaje hacia tu próximo destino. Contáctanos para conocer precios y disponibilidad.</p>
+      </div>
+ 
+      <!-- Guyana destacado -->
+      <div class="flight-featured">
+        <div class="flight-featured-info">
+          <div class="flight-flag">🇬🇾</div>
+          <div>
+            <h3>Guyana – Vuelos Directos</h3>
+            <p>Equipaje: 10 kg de mano + maleta de 30 kg</p>
+            <p class="discount-badge"><i class="fas fa-tag"></i> Descuento de 50 USD por persona si viajan más de uno</p>
+          </div>
+        </div>
+        <div class="flight-featured-price">
+          <span class="card-price">1.550 <sup>USD</sup></span>
+          <button class="btn-primary" onclick="openWhatsApp('Guyana','Vuelo directo con equipaje','1.550 USD')">
+            <i class="fab fa-whatsapp"></i> Me interesa
+          </button>
+        </div>
+      </div>
+ 
+      <!-- Otros destinos -->
+      <h3 class="sub-section-title">Otros destinos disponibles</h3>
+      <div class="destinations-grid" id="destGrid">
+        <!-- Generado dinámicamente por JS -->
+      </div>
+    </div>
+  </section>
+ 
+  <!-- PAQUETES TODO INCLUIDO CUBA → GUYANA -->
+  <section class="section section-dark" id="paquetes-guyana">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Desde Cuba vía Guyana</p>
+        <h2 class="section-title">Paquetes Todo Incluido</h2>
+        <p class="section-sub">Vuelo a Guyana + traslado hasta tu país destino + comidas + alojamiento + garantía de integridad física.</p>
+      </div>
+      <div class="cards-grid">
+ 
+        <article class="card card-dark">
+          <div class="card-flag">🇧🇷</div>
+          <div class="card-body">
+            <h3 class="card-country">Boa Vista, Brasil</h3>
+            <p class="card-type">Paquete Cuba → Guyana → Boa Vista</p>
+            <ul class="card-details">
+              <li><i class="fas fa-plane"></i> Vuelo a Guyana incluido</li>
+              <li><i class="fas fa-shuttle-van"></i> Traslado hasta Boa Vista</li>
+              <li><i class="fas fa-utensils"></i> Comidas principales</li>
+              <li><i class="fas fa-shield-halved"></i> Garantía de integridad física</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">2.100 <sup>USD</sup></span>
+            <button class="btn-card btn-card-dark" onclick="openWhatsApp('Boa Vista (Brasil)','Paquete todo incluido Cuba → Guyana → Boa Vista','2.100 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <article class="card card-dark card-featured-dark">
+          <div class="card-badge">Salida Jul 28</div>
+          <div class="card-flag">🇧🇷</div>
+          <div class="card-body">
+            <h3 class="card-country">Cualquier ciudad de Brasil</h3>
+            <p class="card-type">Paquete Cuba → Guyana → Brasil</p>
+            <ul class="card-details">
+              <li><i class="fas fa-calendar"></i> Desde 28 de julio: 2.300 USD</li>
+              <li><i class="fas fa-calendar"></i> Salida en junio: 2.350 USD</li>
+              <li><i class="fas fa-utensils"></i> Comidas + alojamiento</li>
+              <li><i class="fas fa-shield-halved"></i> Garantía de integridad física</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">Desde 2.300 <sup>USD</sup></span>
+            <button class="btn-card btn-card-dark" onclick="openWhatsApp('Brasil (cualquier ciudad)','Paquete todo incluido Cuba → Guyana → Brasil','desde 2.300 USD')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </article>
+ 
+        <article class="card card-dark">
+          <div class="card-flag">🌎</div>
+          <div class="card-body">
+            <h3 class="card-country">Otros Destinos</h3>
+            <p class="card-type">Perú · Paraguay · Uruguay · Argentina · Ecuador · Chile · Bolivia · Colombia</p>
+            <ul class="card-details">
+              <li><i class="fas fa-plane"></i> Vuelo a Guyana incluido</li>
+              <li><i class="fas fa-shuttle-van"></i> Traslado hasta destino</li>
+              <li><i class="fas fa-utensils"></i> Comidas + descanso</li>
+              <li><i class="fas fa-shield-halved"></i> Garantía de integridad</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">Consultar precio</span>
+            <button class="btn-card btn-card-dark" onclick="openWhatsApp('Destinos desde Guyana','Paquete todo incluido Cuba → Guyana → Varios Destinos','A consultar')">
+              <i class="fab fa-whatsapp"></i> Consultar
+            </button>
+          </div>
+        </article>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- NOSOTROS -->
+  <section class="section" id="nosotros">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Quiénes somos</p>
+        <h2 class="section-title">Tu gestora de confianza</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Somos un equipo especializado en gestión de visados y viajes internacionales desde Cuba. Con <strong>más de 100 trámites exitosos</strong>, nuestra fundadora y encargada, <strong>Mireisy Guedes Palau</strong>, ha acompañado a cientos de familias y personas a cumplir su sueño de viajar al exterior con toda la documentación en regla.</p>
+          <p>Ofrecemos asesoría personalizada desde el primer contacto hasta la obtención de tu visa o llegada a destino. Nuestra red de contactos en embajadas y consulados nos permite ofrecer tiempos de tramitación reales y tasas de éxito muy elevadas.</p>
+          <div class="about-contact">
+            <a href="https://wa.me/5353773988?text=Hola%20Mireisy%2C%20me%20interesa%20obtener%20información%20sobre%20sus%20servicios%20de%20visados." target="_blank" class="about-link">
+              <i class="fab fa-whatsapp"></i> +53 53773988
+            </a>
+            <a href="mailto:mireisyguedes@gmail.com" class="about-link">
+              <i class="fas fa-envelope"></i> mireisyguedes@gmail.com
+            </a>
+            <a href="https://chat.whatsapp.com/BSVwWWh36iy5NWn88Jydbh" target="_blank" class="about-link">
+              <i class="fab fa-whatsapp"></i> Grupo WhatsApp – Testimonios
+            </a>
+          </div>
+        </div>
+        <div class="about-features">
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-star"></i></div>
+            <div>
+              <h4>Más de 100 visas gestionadas</h4>
+              <p>Trayectoria comprobada con clientes satisfechos en nuestro grupo de WhatsApp.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-headset"></i></div>
+            <div>
+              <h4>Asesoría personalizada</h4>
+              <p>Te acompañamos en cada paso del proceso, resolvemos todas tus dudas.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+            <div>
+              <h4>Garantía de éxito</h4>
+              <p>Varios de nuestros paquetes tienen garantía total o reintento sin costo adicional.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-globe"></i></div>
+            <div>
+              <h4>Amplia cobertura</h4>
+              <p>Destinos en América, Europa y más. Siempre buscamos las mejores opciones para ti.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- CONTACTO -->
+  <section class="section section-dark" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Hablemos</p>
+        <h2 class="section-title">Contáctanos</h2>
+        <p class="section-sub">Escríbenos directamente y resolvemos todas tus dudas sin compromiso.</p>
+      </div>
+      <div class="contact-grid">
+        <a href="https://wa.me/5353773988?text=Hola%20Mireisy%2C%20quiero%20información%20sobre%20visados%20y%20pasajes." target="_blank" class="contact-card">
+          <div class="contact-icon" style="background:var(--whatsapp)"><i class="fab fa-whatsapp"></i></div>
+          <h4>WhatsApp directo</h4>
+          <p>+53 53773988</p>
+          <span>Mireisy Guedes Palau</span>
+        </a>
+        <a href="mailto:mireisyguedes@gmail.com" class="contact-card">
+          <div class="contact-icon" style="background:var(--gold)"><i class="fas fa-envelope"></i></div>
+          <h4>Correo electrónico</h4>
+          <p>mireisyguedes@gmail.com</p>
+          <span>Respuesta en 24h</span>
+        </a>
+        <a href="https://chat.whatsapp.com/BSVwWWh36iy5NWn88Jydbh" target="_blank" class="contact-card">
+          <div class="contact-icon" style="background:var(--accent)"><i class="fab fa-whatsapp"></i></div>
+          <h4>Grupo WhatsApp</h4>
+          <p>Visas y Pasajes Disponibles</p>
+          <span>Ver testimonios y ofertas</span>
+        </a>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">VisaWorld <span>Cuba</span></span>
+      </div>
+      <p class="footer-copy">© 2025 VisaWorld Cuba · Todos los derechos reservados · Mireisy Guedes Palau</p>
+      <div class="footer-links">
+        <a href="https://wa.me/5353773988" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="mailto:mireisyguedes@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+ 
+  <script src="main.js"></script>
+</body>
+</html>
